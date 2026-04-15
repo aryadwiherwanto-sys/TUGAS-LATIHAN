@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Latihan Markup</title>
+
+   
+    <link rel="stylesheet" href="style.css"/>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+</head>
+<body>
+
+<div id="wrapper">
+
+    <div id="header">
+      
+
+        <ul id="menu-utama">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Tutorial</a></li>
+            <li><a href="#">Video</a></li>
+        </ul>
+
+        <form>
+            <input type="text" placeholder="Search..." />
+        </form>
+    </div>
+
+ 
+    <div class="slider">
+        <div><img src="image.png"></div>
+        <div><img src="image copy.png"></div>
+    </div>
+
+    <div id="content">
+
+        <div id="daftar-artikel">
+
+            <div class="artikel">
+                <img src="miles.jpg" />
+                <div>
+                    <h1>Spider-Man: Miles Morales</h1>
+                    <b>Nov 12, 2020</b>
+                    <b>Views : 5,487,497</b>
+                    <p>Miles Morales is a young teenager who becomes the new Spider-Man in New York City. After gaining powers similar to Peter Parker, he learns to balance his life as a student and a hero.</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+            <div class="artikel">
+                <img src="peter.jpg" />
+                <div>
+                    <h1>Spider-Man: Peter Parker</h1>
+                    <b>Jan 12, 2020</b>
+                    <b>Views : 9,487,497</b>
+                    <p>Peter Parker is a young student who gains spider-like abilities after being bitten by a radioactive spider.</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+             <div class="artikel">
+                <img src="gwen.jpg" alt="Gambar Artikel" />
+                <div>
+                    <h1>Spider-Gwen: Gwen Stacy</h1>
+                    <b>Jun 12, 2020</b>
+                    <b>Views : 6,487,497</b>
+                    <p>Gwen Stacy becomes Spider-Woman in her own universe after being bitten by a radioactive spider. Unlike other versions, she faces her journey as a hero while dealing with loss and responsibility.</p>
+                    <a href="#">Watch This</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div id="sidebar">
+            <h2>Who we are?</h2>
+            <p>SpiderVerse Hub is a place where fans can explore everything about Spider-Man and Spider-Gwen. We focus on Gwen Stacy, a hero from another universe who becomes Spider-Woman. We share information about movies, comics, and stories related to her journey. Our goal is to provide interesting and inspiring content for fans of Spider-Gwen and the Spider-Verse..</p>
+        
+        <h2>Artikel berdasarkan kategori</h2> 
+             <ul> 
+                <li><a href= >Movies</a></li> 
+                <li><a href= >Game</a></li> 
+                <li><a href= >Comics</a></li> 
+                <li><a href= >News</a></li> 
+                <li><a href= >Off Topic</a></li> 
+        </div>
+    </div>
+
+    <div id="footer">
+        <p>Copyright 2026 by Arya X PPLG 1</p>
+    </div>
+
+</div>
+
+<!--  jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!--  SLICK JS -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<!--  AKTIFKAN SLIDER -->
+<script>
+$(document).ready(function(){
+  $('.slider').slick({
+    autoplay: true,
+    autoplaySpeed: 2000,
+    dots: true,
+    arrows: true
+  });
+});
+</script>
+
+</body>
+</html>
